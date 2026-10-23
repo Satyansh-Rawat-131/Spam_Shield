@@ -1,0 +1,55 @@
+From: billing@examp1e-bank.test
+To: you@example.com
+Subject: Overdue Invoice #4821
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6261258370495737011=="
+
+--===============6261258370495737011==
+Content-Type: multipart/alternative;
+ boundary="===============1847071255301123820=="
+
+--===============1847071255301123820==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear customer, your invoice is overdue. See the attached file. Archive passwo=
+rd: 1234
+
+--===============1847071255301123820==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Pay now: <a href=3D"http://evil.test/pay">www.yourbank.com</a></p><div sty=
+le=3D"display:none">free pills viagra</div><img src=3D"http://track.test/p.gi=
+f" width=3D"1" height=3D"1">
+
+--===============1847071255301123820==--
+
+--===============6261258370495737011==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_4821.pdf.exe"
+MIME-Version: 1.0
+
+TVoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAABUaGlzIHByb2dyYW0gY2Fubm90IGJlIHJ1biBpbiBET1MgbW9kZS4NCiQA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+
+--===============6261258370495737011==
+Content-Type: application/zip
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="statement.zip"
+MIME-Version: 1.0
+
+UEsDBBQAAAAAAHABQ13eEHmXDgEAAA4BAAANAAAAc3RhdGVtZW50LnBkZk1aAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+VGhpcyBwcm9ncmFtIGNhbm5vdCBiZSBydW4gaW4gRE9TIG1vZGUuDQokAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFBLAQIUABQAAAAAAHABQ13eEHmXDgEAAA4BAAAN
+AAAAAAAAAAAAAACAAQAAAABzdGF0ZW1lbnQucGRmUEsFBgAAAAABAAEAOwAAADkBAAAAAA==
+
+--===============6261258370495737011==--

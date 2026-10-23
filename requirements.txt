@@ -1,0 +1,8 @@
+streamlit
+tensorflow==2.17.0
+scikit-learn
+joblib
+numpy
+nltk
+plotly
+pandas

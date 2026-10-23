@@ -1,0 +1,3 @@
+# Optional blocklist: one SHA-256 hash per line. '#' starts a comment.
+# Example (this is the SHA-256 of the harmless EICAR test string):
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f

@@ -1,0 +1,21 @@
+From: john@example.com
+To: you@example.com
+Subject: Meeting notes
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1019871725822236671=="
+
+--===============1019871725822236671==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hi, notes from today's meeting are attached. Thanks!
+
+--===============1019871725822236671==
+Content-Type: text/plain
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="notes.txt"
+MIME-Version: 1.0
+
+TWVldGluZyBub3Rlczogc2hpcCBvbiBGcmlkYXku
+
+--===============1019871725822236671==--
